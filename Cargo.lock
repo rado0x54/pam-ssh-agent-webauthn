@@ -481,7 +481,7 @@ dependencies = [
 
 [[package]]
 name = "pam-ssh-agent-webauthn"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "base64",
  "env_logger",

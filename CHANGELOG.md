@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1 (2026-06-19)
+
+- fix(pam): bump pam-bindings to 0.3.0 and drop pam_get_user workaround ([#21](https://github.com/rado0x54/pam-ssh-agent-webauthn/pull/21))
+
 ## v1.0.0 (2026-05-03)
 
 - chore: bundle THIRD_PARTY_LICENSES with releases and add SPDX file headers ([#19](https://github.com/rado0x54/pam-ssh-agent-webauthn/pull/19))
